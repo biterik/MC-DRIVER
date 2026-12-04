@@ -1,12 +1,12 @@
 # biterik/MC-DRIVER — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FMC-DRIVER%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2FMC-DRIVER%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-03T02:37:47Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-04T04:31:37Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2026-06-02 |
-| Tracked by repo-vitals since | 2026-06-25 (162 days)³ |
+| Tracked by repo-vitals since | 2026-06-25 (163 days)³ |
 
 
 ## Summary
@@ -15,7 +15,7 @@ _Updated 2026-12-03T02:37:47Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 |---|---:|---:|---:|
 | Views | 2 | 6 | 12 |
 | Unique visitors¹ | 2 | 6 | 10 |
-| Clones | 282 | 568 | 771 |
+| Clones | 289 | 576 | 780 |
 | Stars gained | 0 | 0 | 0 |
 | Release downloads gained | 0 | 0 | 0 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-03T02:37:47Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-06-25 (162 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-06-25 (163 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
 | Views | 12 | 2.2 |
-| Unique visitors¹ | 10 | 1.9 |
-| Clones | 771 | 142.8 |
-| Unique cloners¹ | 540 | 100.0 |
+| Unique visitors¹ | 10 | 1.8 |
+| Clones | 780 | 143.6 |
+| Unique cloners¹ | 545 | 100.3 |
 | Stars gained | 0 | 0.0 |
 | Release downloads gained | 0 | 0.0 |
 
@@ -39,14 +39,14 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁█▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁··  (2 total)
-clones ▁▅▄▄▂▄▅▅▄▁▇▄▂▁▅▃▅▂▄▁▁█▅▁▄▂▆▁··  (282 total)
+views  █▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁··  (2 total)
+clones ▅▄▄▂▄▅▅▄▁▇▄▂▁▅▃▅▂▄▁▁█▅▁▄▂▆▁▃··  (289 total)
 ```
 
 ('·' = day without data)
 
 Stars: **0** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 2 unique visitors → 177 unique cloners → 0 stars gained → 0 downloads gained
+**Conversion funnel (30 d):** 2 unique visitors → 180 unique cloners → 0 stars gained → 0 downloads gained
 
 
 ## Releases
@@ -73,7 +73,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-MC-DRIVER-2026-12-03.md](reports/biterik-MC-DRIVER-2026-12-03.md)
+[reports/biterik-MC-DRIVER-2026-12-04.md](reports/biterik-MC-DRIVER-2026-12-04.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
