@@ -7,27 +7,27 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-08T14:39:32Z",
-  "date": "2026-12-08",
+  "collected_at": "2026-12-09T16:59:01Z",
+  "date": "2026-12-09",
   "derived": {
-    "clones_last_30d": 267,
-    "clones_last_7d": 31,
+    "clones_last_30d": 271,
+    "clones_last_7d": 37,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 170,
+      "unique_cloners": 172,
       "unique_visitors": 1
     },
-    "history_days": 167,
+    "history_days": 168,
     "per_30d": {
-      "clones": 144.1,
+      "clones": 145.9,
       "downloads_gained": 0.0,
       "stars_gained": 0.0,
-      "unique_cloners": 100.8,
+      "unique_cloners": 101.6,
       "unique_visitors": 1.8,
-      "views": 2.2
+      "views": 2.1
     },
     "repo_created_at": "2026-06-02T09:21:31Z",
     "star_forecast": {
@@ -40,35 +40,35 @@
     "stars_gained_7d": 0,
     "stars_now": 0,
     "totals": {
-      "clones": 802,
+      "clones": 817,
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 561,
+      "unique_cloners": 569,
       "unique_visitors": 10,
       "views": 12
     },
-    "tracking_days": 167,
+    "tracking_days": 168,
     "tracking_since": "2026-06-25",
     "views_last_30d": 1,
     "views_last_7d": 0,
     "views_prev_7d": 0,
     "windows": {
       "30d": {
-        "clones": 267,
+        "clones": 271,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 1,
         "views": 1
       },
       "365d": {
-        "clones": 802,
+        "clones": 817,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 10,
         "views": 12
       },
       "90d": {
-        "clones": 580,
+        "clones": 594,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 5,
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 0,
-    "pushed_at": "2026-12-07T13:48:31Z",
-    "size_kb": 405
+    "pushed_at": "2026-12-08T14:39:36Z",
+    "size_kb": 406
   },
   "popularity": {
     "forks": 0,
@@ -97,10 +97,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-11-24": {
-        "count": 2,
-        "uniques": 2
-      },
       "2026-11-25": {
         "count": 28,
         "uniques": 17
@@ -152,15 +148,15 @@
       "2026-12-07": {
         "count": 14,
         "uniques": 9
+      },
+      "2026-12-08": {
+        "count": 15,
+        "uniques": 8
       }
     },
     "paths": [],
     "referrers": [],
     "views": {
-      "2026-11-24": {
-        "count": 0,
-        "uniques": 0
-      },
       "2026-11-25": {
         "count": 0,
         "uniques": 0
@@ -210,6 +206,10 @@
         "uniques": 0
       },
       "2026-12-07": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-08": {
         "count": 0,
         "uniques": 0
       }
